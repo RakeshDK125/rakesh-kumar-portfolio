@@ -66,15 +66,15 @@ export function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--surface-overlay)] backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 px-3 pt-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-overlay)] px-4 shadow-sm backdrop-blur-md sm:px-5">
         <Link
           href="/"
-          className="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg pr-2 transition-opacity hover:opacity-90"
+          className="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg pr-2 transition-opacity hover:opacity-90 active:scale-[0.98]"
           aria-label={`${profile.name} — Home`}
         >
           <RkMonogram className="h-9 w-9 shrink-0" />
-          <span className="text-sm font-semibold tracking-tight text-[var(--text-primary)] sm:text-base">
+          <span className="font-serif text-base font-bold tracking-tight text-[var(--text-primary)] sm:text-lg">
             {profile.name}
           </span>
         </Link>
@@ -142,7 +142,7 @@ export function Navbar() {
       {mobileOpen ? (
         <div
           id="mobile-navigation-drawer"
-          className="border-t border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-4 lg:hidden"
+          className="mx-auto mt-2 max-w-6xl rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-secondary)] px-4 py-4 shadow-lg lg:hidden"
         >
           <nav
             aria-label="Mobile navigation"
