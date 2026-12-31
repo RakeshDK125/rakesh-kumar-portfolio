@@ -53,6 +53,22 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
       page.getByText(/Results in Engineering — Elsevier.*Under Peer Review/i).first()
     ).toBeVisible();
 
+    await expect(
+      page.getByText("Advanced Generative AI").first()
+    ).toBeVisible();
+    await expect(
+      page
+        .getByText("Supervised Machine Learning: Regression and Classification")
+        .first()
+    ).toBeVisible();
+    await expect(
+      page
+        .getByText(
+          "Quantum Computing – Foundations, Algorithms, and Emerging Directions"
+        )
+        .first()
+    ).toBeVisible();
+
     const bodyText = await page.locator("body").innerText();
     expect(bodyText).not.toContain("2023–2028");
     for (const excluded of EXCLUDED_TERMS) {

@@ -136,6 +136,8 @@ export interface CertificationEntry {
   issuedDate: string;
   credentialId?: string;
   credentialUrl?: string;
+  summary?: string;
+  tags?: string[];
   verified: boolean;
 }
 

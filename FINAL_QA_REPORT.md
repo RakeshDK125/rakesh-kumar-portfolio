@@ -26,6 +26,6 @@
 
 ## Remaining External Configuration & Pending Confirmations
 - **Contact Form Email Delivery:** `POST /api/contact` is implemented and tested for validation/rate-limiting/spam/error handling; actual email delivery requires setting `RESEND_API_KEY` and a verified `CONTACT_FROM_EMAIL` in environment variables. Until configured, the unavailable form stays hidden on the UI while email, phone, copy, and LinkedIn remain active.
-- **Confirmed Portfolio Disclosures:** CGPA (`9.06`) and manuscript status (`Results in Engineering — Elsevier` · `Under Peer Review`) are enabled and verified; academic period (`2023–2028`) and expected graduation remain omitted per user preference.
-- **Future Assets:** `public/documents/Rakesh_Kumar_K_Resume.pdf` (`available: false` in `src/content/resume.ts`) and verified certifications (`src/content/education.ts`).
-- **GitHub Push & Vercel Deployment:** Local repository committed on `main`; Vercel CLI authenticated (`rakeshdk125`). Ready for GitHub remote push and Vercel production deployment (`rakeshkumark.vercel.app`).
+- **Confirmed Portfolio Disclosures:** CGPA (`9.06`), manuscript status (`Results in Engineering — Elsevier` · `Under Peer Review`), MediAssist live demo (`https://medical-assistant-by-rakesh-kumar-k.vercel.app/`), and 3 verified certifications (`Advanced Generative AI`, `Supervised Machine Learning: Regression and Classification`, `Quantum Computing – Foundations, Algorithms, and Emerging Directions`) are active and verified; academic period (`2023–2028`), expected graduation, and private registration numbers remain excluded.
+- **Future Assets:** `public/documents/Rakesh_Kumar_K_Resume.pdf` (`available: false` in `src/content/resume.ts`).
+- **GitHub Push & Vercel Deployment:** Pushed to `https://github.com/RakeshDK125/rakesh-kumar-portfolio` (`main`) and connected to Vercel (`https://rakeshkumark.vercel.app`).
