@@ -38,7 +38,7 @@ export const profile: ProfessionalProfile = {
     confirmed: false,
   },
   cgpa: {
-    value: "9.06 / 10 (Up to 7th Semester)",
+    value: "9.06",
     confirmed: true,
   },
   email: "rakeshkarna05@gmail.com",

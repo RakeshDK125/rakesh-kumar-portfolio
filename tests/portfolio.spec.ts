@@ -48,9 +48,7 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
     await expect(
       page.locator("#home").getByText("Integrated M.Tech Data Science — VIT, Vellore")
     ).toBeVisible();
-    await expect(
-      page.getByText("9.06 / 10 (Up to 7th Semester)").first()
-    ).toBeVisible();
+    await expect(page.getByText("9.06").first()).toBeVisible();
     await expect(
       page.getByText(/Results in Engineering — Elsevier.*Under Peer Review/i).first()
     ).toBeVisible();

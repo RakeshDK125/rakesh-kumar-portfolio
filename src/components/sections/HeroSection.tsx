@@ -44,7 +44,7 @@ export function HeroSection() {
             <HeroEntrance delay={0.05}>
               <h1
                 id="hero-heading"
-                className="mt-5 text-4xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]"
+                className="mt-5 font-serif text-4xl font-bold tracking-tight text-[var(--text-primary)] sm:text-5xl lg:text-[3.6rem] lg:leading-[1.08]"
               >
                 {profile.name}
               </h1>

@@ -2,7 +2,7 @@
 
 ## Confirmed & Active Content
 - **Identity:** Rakesh Kumar K — Integrated M.Tech Data Science, Vellore Institute of Technology, Vellore
-- **CGPA:** `9.06 / 10 (Up to 7th Semester)` (confirmed)
+- **CGPA:** `9.06` (confirmed)
 - **Headline:** AI & Machine Learning | Data Science | Generative AI | Data Engineering
 - **Research Publication Status:** `Results in Engineering — Elsevier` · `Under Peer Review` (confirmed)
 - **Contact:** `rakeshkarna05@gmail.com`, `+91 63804 29490`

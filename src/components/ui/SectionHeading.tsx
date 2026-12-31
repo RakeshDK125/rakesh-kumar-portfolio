@@ -18,7 +18,7 @@ export function SectionHeading({
       </p>
       <h2
         id={id}
-        className="text-2xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-3xl"
+        className="font-serif text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl"
       >
         {title}
       </h2>

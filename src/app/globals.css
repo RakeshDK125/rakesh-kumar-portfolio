@@ -14,7 +14,7 @@
   --border-subtle: #E2E8F0;
   --ring-focus: #1D4ED8;
   --surface-overlay: rgba(255, 255, 255, 0.86);
-  --grid-line: rgba(15, 23, 42, 0.045);
+  --grid-dot: rgba(15, 23, 42, 0.14);
 }
 
 .dark {
@@ -29,12 +29,13 @@
   --border-subtle: #253043;
   --ring-focus: #60A5FA;
   --surface-overlay: rgba(8, 13, 24, 0.86);
-  --grid-line: rgba(96, 165, 250, 0.06);
+  --grid-dot: rgba(96, 165, 250, 0.18);
 }
 
 @theme inline {
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Times New Roman", Georgia, Cambria, Times, serif;
 }
 
 html {
@@ -67,12 +68,10 @@ body {
   transition: background-color 200ms ease, color 200ms ease;
 }
 
-/* Subtle editorial grid backdrop */
+/* Subtle editorial dot-matrix backdrop */
 .editorial-grid {
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: 48px 48px;
+  background-image: radial-gradient(circle, var(--grid-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 /* Accessible high-visibility focus rings */
