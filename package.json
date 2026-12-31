@@ -1,0 +1,39 @@
+{
+  "name": "rakesh-kumar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production portfolio for Rakesh Kumar K — AI & Machine Learning, Data Science, Generative AI, and Data Engineering",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "optimize:portrait": "node scripts/optimize-portrait.mjs"
+  },
+  "dependencies": {
+    "geist": "^1.10.0",
+    "lucide-react": "^1.98.0",
+    "motion": "^15.0.4",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "resend": "^6.51.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/eslintrc": "^3.3.7",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}

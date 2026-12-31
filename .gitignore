@@ -1,0 +1,41 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build outputs
+/.next/
+/out/
+/build/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local environment & secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Private source assets & confidential documents
+/private-source-assets/
+*.docx
+*.doc
+*.zip
+
+# Testing & audits
+/playwright-report/
+/test-results/
+/.lighthouse/
+
+# Vercel
+/.vercel
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

@@ -1,0 +1,95 @@
+import type { SkillGroup } from "@/types/portfolio";
+
+export const skillGroups: SkillGroup[] = [
+  {
+    id: "programming",
+    title: "Programming Languages",
+    summary: "Core languages applied across modeling, pipelines, and web applications.",
+    items: ["Python", "TypeScript", "JavaScript", "SQL", "Java", "C", "R"],
+  },
+  {
+    id: "ai-ml",
+    title: "AI & Machine Learning",
+    summary: "Statistical modeling, anomaly detection, and experimental evaluation.",
+    items: [
+      "Classification & Regression",
+      "Clustering",
+      "Anomaly Detection",
+      "Feature Engineering",
+      "Model Evaluation",
+      "Reinforcement Learning",
+    ],
+  },
+  {
+    id: "data-science",
+    title: "Data Science & Analytics",
+    summary: "Turning raw operational and workforce datasets into clear evidence.",
+    items: [
+      "Data Preprocessing",
+      "Exploratory Data Analysis",
+      "Statistical Analysis",
+      "Time-Series Forecasting",
+      "Predictive Analytics",
+    ],
+  },
+  {
+    id: "data-engineering",
+    title: "Data Engineering & Systems",
+    summary: "Streaming pipelines, log parsing, and hardware telemetry observability.",
+    items: [
+      "Streaming Pipelines",
+      "Apache Kafka",
+      "Drain3 Log Parsing",
+      "PostgreSQL",
+      "SQLite (WAL)",
+      "NVIDIA NVML & psutil",
+    ],
+  },
+  {
+    id: "genai",
+    title: "Generative AI & Agentic Systems",
+    summary: "LLM-assisted interfaces and coordinated multi-agent architectures.",
+    items: [
+      "Gemini API Integration",
+      "Prompt Engineering",
+      "Multi-Agent Architectures",
+      "AI Application Development",
+      "Explainable Advisories",
+    ],
+  },
+  {
+    id: "frameworks",
+    title: "Libraries & Frameworks",
+    summary: "Full-stack TypeScript web tooling and Python scientific libraries.",
+    items: [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "FastAPI",
+      "Flask",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+    ],
+  },
+  {
+    id: "visualization",
+    title: "Visualization & Dashboards",
+    summary: "Analytical dashboards and accessible data presentation.",
+    items: ["Streamlit", "Recharts", "Matplotlib", "Power BI", "Tableau", "Leaflet / OpenStreetMap"],
+  },
+  {
+    id: "tooling-research",
+    title: "Engineering, Cloud & Research",
+    summary: "Version control, containerization, and research-driven workflows.",
+    items: [
+      "Git & GitHub",
+      "Docker",
+      "Firebase",
+      "Supabase",
+      "REST APIs",
+      "Adaptive Digital Twins",
+      "Research Methodology",
+    ],
+  },
+];
