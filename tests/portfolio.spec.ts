@@ -69,9 +69,16 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
         .first()
     ).toBeVisible();
 
+    await expect(
+      page
+        .locator('a[href="/documents/Rakesh_Quantum_Computing_Certificate.pdf"]')
+        .first()
+    ).toBeVisible();
+
     const bodyText = await page.locator("body").innerText();
     expect(bodyText).not.toContain("2023–2028");
     expect(bodyText).not.toContain("Rakesh-Mediassist");
+    expect(bodyText).not.toContain("tinyurl.com/bdhawvee");
     for (const excluded of EXCLUDED_TERMS) {
       expect(bodyText).not.toContain(excluded);
     }

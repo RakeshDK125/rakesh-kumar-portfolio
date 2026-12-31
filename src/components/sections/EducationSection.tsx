@@ -136,10 +136,18 @@ export function EducationSection() {
                         href={cert.credentialUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`Verify Credential for ${cert.title}`}
+                        aria-label={`${
+                          cert.credentialUrl.startsWith("/documents/")
+                            ? "View Certificate"
+                            : "Verify Credential"
+                        } for ${cert.title}`}
                         className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] transition-colors hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] active:scale-[0.98]"
                       >
-                        <span>Verify Credential</span>
+                        <span>
+                          {cert.credentialUrl.startsWith("/documents/")
+                            ? "View Certificate"
+                            : "Verify Credential"}
+                        </span>
                         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       </a>
                     ) : null}
