@@ -126,6 +126,19 @@ export function ProjectsSection() {
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
 
+                    {project.liveUrl ? (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Live demo for ${project.title}`}
+                        className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[var(--accent-action)] px-3.5 py-2 text-xs font-semibold text-white transition-all hover:opacity-95 active:scale-[0.98]"
+                      >
+                        <span>Live</span>
+                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      </a>
+                    ) : null}
+
                     {project.repositoryUrl ? (
                       <a
                         href={project.repositoryUrl}

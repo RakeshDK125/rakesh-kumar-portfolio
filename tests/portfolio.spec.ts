@@ -84,6 +84,13 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
     await expect(
       page.locator('a[href="tel:+916380429490"]').first()
     ).toBeVisible();
+    await expect(
+      page
+        .locator(
+          'a[href="https://medical-assistant-by-rakesh-kumar-k.vercel.app/"]'
+        )
+        .first()
+    ).toBeVisible();
 
     // Portrait loads naturally
     const portrait = page.locator("picture img");

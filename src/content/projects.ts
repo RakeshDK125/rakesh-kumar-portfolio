@@ -166,6 +166,7 @@ export const projects: ProjectItem[] = [
     ],
     githubRepoName: "Rakesh-Mediassist",
     repositoryUrl: "https://github.com/RakeshDK125/Rakesh-Mediassist",
+    liveUrl: "https://medical-assistant-by-rakesh-kumar-k.vercel.app/",
     featured: true,
   },
   {
