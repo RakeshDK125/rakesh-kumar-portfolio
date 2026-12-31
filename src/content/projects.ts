@@ -164,8 +164,6 @@ export const projects: ProjectItem[] = [
       "Leaflet and OpenStreetMap layers locate nearby healthcare facilities.",
       "Firebase and Dexie (IndexedDB) manage user records and offline availability.",
     ],
-    githubRepoName: "Rakesh-Mediassist",
-    repositoryUrl: "https://github.com/RakeshDK125/Rakesh-Mediassist",
     liveUrl: "https://medical-assistant-by-rakesh-kumar-k.vercel.app/",
     featured: true,
   },

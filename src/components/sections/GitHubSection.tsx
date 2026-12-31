@@ -45,7 +45,11 @@ export function GitHubSection({
           </FadeIn>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div
+          className={`grid grid-cols-1 gap-5 ${
+            repositories.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"
+          }`}
+        >
           {repositories.map((repo, idx) => (
             <FadeIn key={repo.name} delay={idx * 0.05}>
               <article className="flex h-full flex-col justify-between rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 transition-colors hover:border-[var(--accent-primary)]/50">

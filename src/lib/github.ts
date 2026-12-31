@@ -41,19 +41,6 @@ const APPROVED_REPO_FALLBACKS: GitHubRepoSummary[] = [
     mappedProjectTitle: "Blockchain-Based Fake Product Identification",
     isFallback: true,
   },
-  {
-    name: "Rakesh-Mediassist",
-    htmlUrl: "https://github.com/RakeshDK125/Rakesh-Mediassist",
-    description:
-      "AI-powered healthcare assistance repository supporting symptom guidance, wellness organization, and map-based clinic discovery.",
-    language: "TypeScript",
-    stars: 0,
-    forks: 0,
-    updatedAt: "2025-10-22T12:02:07Z",
-    mappedProjectSlug: "mediassist",
-    mappedProjectTitle: "MediAssist",
-    isFallback: true,
-  },
 ];
 
 const REPO_TO_PROJECT = new Map(

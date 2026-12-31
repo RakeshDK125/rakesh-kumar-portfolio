@@ -71,6 +71,7 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
 
     const bodyText = await page.locator("body").innerText();
     expect(bodyText).not.toContain("2023–2028");
+    expect(bodyText).not.toContain("Rakesh-Mediassist");
     for (const excluded of EXCLUDED_TERMS) {
       expect(bodyText).not.toContain(excluded);
     }
