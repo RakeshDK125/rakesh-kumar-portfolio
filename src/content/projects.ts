@@ -285,7 +285,7 @@ export const projects: ProjectItem[] = [
     evaluationNote:
       "Evaluated primarily on an NVIDIA Tesla T4 in Google Colab (Environment A) under synthetic GPU workloads, and validated on a separate Intel Core Windows laptop fallback environment (Environment B) using host-level psutil counters.",
     disclaimer:
-      "Collaborative academic engineering project (VIT CSI4007). Version 1.0 is advisory only—it does not perform autonomous clock throttling, automatic workload migration, or validated hardware-failure prediction.",
+      "Collaborative academic engineering project at VIT, Vellore. Version 1.0 is advisory only—it does not perform autonomous clock throttling, automatic workload migration, or validated hardware-failure prediction.",
     technologies: [
       "Python",
       "NVIDIA NVML",
