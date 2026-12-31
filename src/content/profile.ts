@@ -3,7 +3,8 @@ import type { ProfessionalProfile } from "@/types/portfolio";
 export const profile: ProfessionalProfile = {
   name: "Rakesh Kumar K",
   monogram: "RK",
-  headline: "AI & Machine Learning | Data Science | Generative AI | Data Engineering",
+  headline:
+    "AI & Machine Learning | Data Science | Generative AI | Data Engineering",
   heroStatement: "Engineering Intelligence. Transforming Data into Impact.",
   supportingIntro:
     "Integrated M.Tech Data Science student at Vellore Institute of Technology, passionate about artificial intelligence, research-driven innovation and building intelligent, data-driven solutions.",
@@ -27,7 +28,7 @@ export const profile: ProfessionalProfile = {
   university: "Vellore Institute of Technology, Vellore",
   universityShort: "VIT, Vellore",
   programme: "Integrated M.Tech Data Science",
-  // Subject to confirmation before public display
+  // Academic period omitted per user preference
   academicPeriod: {
     value: "2023–2028",
     confirmed: false,
@@ -37,8 +38,8 @@ export const profile: ProfessionalProfile = {
     confirmed: false,
   },
   cgpa: {
-    value: "9.06/10",
-    confirmed: false,
+    value: "9.06 / 10 (Up to 7th Semester)",
+    confirmed: true,
   },
   email: "rakeshkarna05@gmail.com",
   emailUri: "mailto:rakeshkarna05@gmail.com",

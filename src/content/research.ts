@@ -35,14 +35,14 @@ export const adaptiveDigitalTwinResearch: ResearchProfile = {
         "Coordinates specialized analytical components to trace potential root causes and surface structured operational recommendations.",
     },
   ],
-  // Subject to confirmation before public display
+  // Confirmed by user for public display
   journal: {
     value: "Results in Engineering — Elsevier",
-    confirmed: false,
+    confirmed: true,
   },
   manuscriptStatus: {
     value: "Under Peer Review",
-    confirmed: false,
+    confirmed: true,
   },
   repositoryUrl: "https://github.com/RakeshDK125/Adaptive-Digital-Twin-Framework",
   githubRepoName: "Adaptive-Digital-Twin-Framework",

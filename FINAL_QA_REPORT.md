@@ -26,6 +26,6 @@
 
 ## Remaining External Configuration & Pending Confirmations
 - **Contact Form Email Delivery:** `POST /api/contact` is implemented and tested for validation/rate-limiting/spam/error handling; actual email delivery requires setting `RESEND_API_KEY` and a verified `CONTACT_FROM_EMAIL` in environment variables. Until configured, the unavailable form stays hidden on the UI while email, phone, copy, and LinkedIn remain active.
-- **Pending User Confirmations:** CGPA (`9.06/10`), academic period (`2023–2028`), expected graduation (`2028`), and manuscript status (`Under Peer Review` at `Results in Engineering — Elsevier`) are gated behind `confirmed: false` flags until confirmed.
+- **Confirmed Portfolio Disclosures:** 7th-semester CGPA (`9.06 / 10 (Up to 7th Semester)`) and manuscript status (`Results in Engineering — Elsevier` · `Under Peer Review`) are enabled and verified; academic period (`2023–2028`) and expected graduation remain omitted per user preference.
 - **Future Assets:** `public/documents/Rakesh_Kumar_K_Resume.pdf` (`available: false` in `src/content/resume.ts`) and verified certifications (`src/content/education.ts`).
-- **GitHub Push & Vercel Deployment:** Local repository initialized and committed; awaiting user approval for remote GitHub repository creation/push and external Vercel deployment.
+- **GitHub Push & Vercel Deployment:** Local repository committed on `main`; Vercel CLI authenticated (`rakeshdk125`). Ready for GitHub remote push and Vercel production deployment (`rakeshkumark.vercel.app`).

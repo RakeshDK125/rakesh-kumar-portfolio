@@ -48,8 +48,15 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
     await expect(
       page.locator("#home").getByText("Integrated M.Tech Data Science — VIT, Vellore")
     ).toBeVisible();
+    await expect(
+      page.getByText("9.06 / 10 (Up to 7th Semester)").first()
+    ).toBeVisible();
+    await expect(
+      page.getByText(/Results in Engineering — Elsevier.*Under Peer Review/i).first()
+    ).toBeVisible();
 
     const bodyText = await page.locator("body").innerText();
+    expect(bodyText).not.toContain("2023–2028");
     for (const excluded of EXCLUDED_TERMS) {
       expect(bodyText).not.toContain(excluded);
     }
@@ -194,6 +201,7 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
     for (const route of ["/", "/research", "/projects/gpu-sage"]) {
       await page.goto(route);
       await page.getByRole("button", { name: "Use dark theme" }).click();
+      await page.waitForTimeout(300);
       const darkResults = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
         .analyze();
@@ -203,6 +211,7 @@ test.describe("Portfolio E2E, Accessibility, Security & Responsiveness", () => {
       ).toEqual([]);
 
       await page.getByRole("button", { name: "Use light theme" }).click();
+      await page.waitForTimeout(300);
       const lightResults = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
         .analyze();
