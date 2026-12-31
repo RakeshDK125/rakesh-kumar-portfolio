@@ -49,10 +49,8 @@ export const certifications: CertificationEntry[] = [
       "Quantum Computing – Foundations, Algorithms, and Emerging Directions",
     issuer: "Vellore Institute of Technology (VIT), Vellore — Value Added Program",
     issuedDate: "February 16 – March 28, 2026",
-    credentialId: "VAC2545",
-    credentialUrl: "/documents/Rakesh_Quantum_Computing_Certificate.pdf",
     summary:
-      "4-week (36-hour) hands-on program and assessment covering quantum computing foundations, algorithms, and tooling.",
+      "Completed a 4-week (36-hour) Value Added Program at Vellore Institute of Technology (VIT), Vellore, including hands-on sessions and a final assessment covering quantum computing foundations, quantum algorithms, Qiskit, PennyLane, and TensorFlow.",
     tags: ["Quantum Computing", "Qiskit", "PennyLane", "TensorFlow"],
     verified: true,
   },
