@@ -67,14 +67,14 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-6 lg:px-8">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-overlay)] px-4 shadow-sm backdrop-blur-md sm:px-5">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-overlay)] px-3 shadow-sm backdrop-blur-md sm:gap-3 sm:px-5">
         <Link
           href="/"
-          className="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg pr-2 transition-opacity hover:opacity-90 active:scale-[0.98]"
+          className="inline-flex min-h-[44px] min-w-0 items-center gap-2 rounded-lg pr-1 transition-opacity hover:opacity-90 active:scale-[0.98]"
           aria-label={`${profile.name} — Home`}
         >
-          <RkMonogram className="h-9 w-9 shrink-0" />
-          <span className="font-serif text-base font-bold tracking-tight text-[var(--text-primary)] sm:text-lg">
+          <RkMonogram className="h-8 w-8 shrink-0 sm:h-9 sm:w-9" />
+          <span className="truncate font-serif text-sm font-bold whitespace-nowrap tracking-tight text-[var(--text-primary)] sm:text-lg">
             {profile.name}
           </span>
         </Link>
